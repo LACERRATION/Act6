@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726023652270",
+    "project_id": "act6-801b3",
+    "storage_bucket": "act6-801b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726023652270:android:6671581c329c595d217e3f",
+        "android_client_info": {
+          "package_name": "com.example.Act6Login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuGp615NbYUk2Y9_Clb4etbkaxrieBRaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
